@@ -1,0 +1,65 @@
+{
+  "welcomeMessage": "Hello! I am the AQUAGUARD Assistant. I work completely offline and can help you with water safety, purification methods, conservation, contamination, water-related diseases, complaint registration, tracking, and AQUAGUARD project details.",
+  "suggestedQuestions": [
+    "How do I check if water is safe?",
+    "Best water purification methods?",
+    "How to raise a complaint?",
+    "How to track my complaint?",
+    "Common water-related diseases?",
+    "Water conservation tips",
+    "About AQUAGUARD project"
+  ],
+  "fallbackMessage": "I can help with water safety, purification methods, conservation, contamination signs, water-related diseases, raising/tracking complaints, and AQUAGUARD project details. Try tapping one of the suggested questions below!",
+  "intents": [
+    {
+      "id": "greeting",
+      "keywords": ["hi", "hello", "hey", "good morning", "good afternoon", "good evening", "namaste", "help"],
+      "response": "Hello! Welcome to AQUAGUARD Community Water Support. Ask me anything about safe drinking water, purification, conservation, diseases, or how to raise and track a water complaint."
+    },
+    {
+      "id": "thanks",
+      "keywords": ["thank", "thanks", "thank you", "ok", "okay", "great", "awesome"],
+      "response": "You are welcome! Stay hydrated and help keep community water sources clean. Let me know if you need anything else."
+    },
+    {
+      "id": "water_safety",
+      "keywords": ["safe", "safety", "check water", "clean water", "potable", "tds", "ph", "drinking water", "quality", "test water"],
+      "response": "Water Safety Guidelines:\n• Safe drinking water should be clear, colorless, odorless, and free from visible particles.\n• Ideal pH is 6.5–8.5 and recommended TDS for drinking water is generally 50–300 mg/L (acceptable up to 500 mg/L).\n• Always store drinking water in clean, covered containers and use a clean ladle instead of dipping hands.\n• If water looks cloudy, smells foul, or tastes metallic/salty, purify it before drinking or report it via the Complaint Portal."
+    },
+    {
+      "id": "purification",
+      "keywords": ["purify", "purification", "boil", "boiling", "filter", "ro", "uv", "chlorine", "chlorination", "sodis", "treat water", "clean"],
+      "response": "Common Water Purification Methods:\n1. Boiling: Bring water to a rolling boil for at least 1–3 minutes to kill bacteria, viruses, and parasites.\n2. Chlorination: Use safe chlorine tablets or drops in recommended doses for emergency disinfection.\n3. RO / UV / UF Filters: Reverse Osmosis (RO) removes dissolved salts/heavy metals; UV neutralizes microbes; UF removes suspended solids.\n4. SODIS (Solar Disinfection): Leave clear PET bottles of water in direct sunlight for 6+ hours.\n5. Ceramic / Sand Filtration: Helps remove turbidity and larger microbes before boiling or disinfection."
+    },
+    {
+      "id": "conservation",
+      "keywords": ["conserve", "conservation", "save water", "wastage", "waste", "rainwater", "harvesting", "tips", "tap"],
+      "response": "Water Conservation Tips:\n• Turn off public and household taps tightly after use; report leaking pipes immediately.\n• Fix dripping taps — a slow drip can waste hundreds of liters per month.\n• Practice rainwater harvesting to recharge groundwater.\n• Reuse clean rinse water (e.g., from washing vegetables) for watering plants.\n• Avoid washing vehicles or streets with running potable water."
+    },
+    {
+      "id": "contamination",
+      "keywords": ["contamination", "contaminated", "dirty", "polluted", "pollution", "smell", "odor", "color", "rust", "sewage", "turbid", "muddy"],
+      "response": "Water Contamination Risks & Signs:\n• Common causes: Leaking sewage lines near water pipes, agricultural pesticide runoff, open dumping near wells/hand pumps, and corroded pipelines.\n• Warning signs: Muddy or yellowish color, foul/rotten-egg smell, oily film, or unusual metallic/bitter taste.\n• Action: Do not drink suspected contaminated water untreated. Boil or use an alternate safe source and submit a 'Water contamination' complaint in Section 09."
+    },
+    {
+      "id": "diseases",
+      "keywords": ["disease", "diseases", "sick", "illness", "cholera", "typhoid", "diarrhea", "dysentery", "hepatitis", "jaundice", "fluorosis", "health", "fever"],
+      "response": "Common Water-Related Diseases & Prevention:\n• Cholera & Diarrhea: Cause severe dehydration; prevent with boiled/safe water and handwashing.\n• Typhoid & Hepatitis A: Spread through sewage-contaminated water and food.\n• Dysentery: Bacterial or amoebic infection causing stomach cramps.\n• Fluorosis: Caused by excess fluoride in groundwater over time.\n• Prevention: Drink boiled/filtered water, wash hands with soap, keep surroundings of hand pumps and standposts clean, and seek medical care early if symptoms appear."
+    },
+    {
+      "id": "raise_complaint",
+      "keywords": ["raise", "raise complaint", "register", "submit", "report", "file complaint", "new complaint", "leakage", "unavailable"],
+      "response": "How to Raise a Complaint:\n1. Scroll to Section 09 (Raise & Track a Water Complaint).\n2. Enter your Full Name, 10-digit Mobile Number, and Village.\n3. Choose a Category: Drinking water unavailable, Water contamination, Water leakage, Irregular water supply, or Other.\n4. Describe the exact location and issue, then click 'Submit Complaint'.\n5. Save your unique Complaint ID (e.g., AQG-20261222-XXXX) shown on confirmation."
+    },
+    {
+      "id": "track_complaint",
+      "keywords": ["track", "track complaint", "track my complaint", "status", "complaint status", "pending", "in progress", "resolved", "complaint id", "check complaint", "lookup", "where is my"],
+      "response": "How to Track Your Complaint:\n1. Go to the 'Track Complaint' panel in Section 09.\n2. Enter your unique Complaint ID (format: AQG-YYYYMMDD-XXXX) or tap a recent ID chip.\n3. Click 'Track' to view the current status:\n   • Pending: Received and awaiting review.\n   • In Progress: Assigned for inspection or repair.\n   • Resolved: Issue has been addressed."
+    },
+    {
+      "id": "project_info",
+      "keywords": ["aquaguard", "project", "csp", "rebala", "village", "student", "sreecharan", "guide", "madeena", "nellore", "about", "weeks", "who"],
+      "response": "About the AQUAGUARD CSP Project:\n• Title: Access to Safe Drinking Water (Community Service Project).\n• Location: Rebala Village, Buchireddypalem Mandal, SPSR Nellore District, Andhra Pradesh.\n• Duration: 8 Weeks (01 June – 12 July 2026; mini-project documentation 13–25 July 2026).\n• Student Contributor: Dhulipalla Sreecharan Kumar (Reg. No. 24JNA31027, Dept. of AI).\n• Faculty Guide: Ms. SK. Madeena, M.Tech.\n• Focus: Field study of overhead tanks, public taps, hand pumps, water-pumping installations, and school awareness."
+    }
+  ]
+}
